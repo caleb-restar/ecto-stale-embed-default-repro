@@ -1,0 +1,4 @@
+_build/
+deps/
+lib/embedded_module_a.ex
+lib/embedded_module_c.ex

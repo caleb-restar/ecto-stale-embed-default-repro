@@ -1,5 +1,9 @@
 # Stale `embeds_one` default after an incremental build
 
+**Disclaimer**
+This content, and the example reproduction code provided, are generated using Claude Opus 5.5 (medium thinking).
+The underlying issue is one that the author encountered and confirmed during normal work.
+
 With `embeds_one ..., defaults_to_struct: true`, a schema's default embed goes stale when the embedded
 schema changes an embed's module and the parent is not recompiled. A full build of the same code works.
 
